@@ -1,0 +1,32 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated batch uploads & outputs (keep sample data/invoices/invoice.png)
+data/invoices/batch/
+data/output/
+
+# Temporary files & logs
+scratch/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
